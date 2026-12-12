@@ -1,6 +1,6 @@
 # Hi, I'm Aum Sohoni 👋
 
-QA Automation Engineer in progress — building test suites in Playwright/TypeScript, backend skills in C#/.NET, and exploring how AI fits into modern testing workflows. Based in Riga, Latvia.
+QA Automation / SDET-leaning developer — Playwright/TypeScript test frameworks, C#/.NET backend, and AI-augmented testing. Based in Riga, Latvia.
 
 ## 🎯 What I'm doing right now
 
@@ -8,7 +8,7 @@ QA Automation Engineer in progress — building test suites in Playwright/TypeSc
 - 🛠️ Growing backend skills in **C#/.NET, EF Core, and PostgreSQL** to better understand the systems I test
 - 🤖 Exploring **AI-augmented QA** — using AI to triage test failures, and learning to test AI-powered features (RAG pipelines)
 - 🎓 Finishing a **Bachelor's in Computer Systems** (Information & Communication Technologies) at Riga Technical University — graduating February 2027
-- 📍 Looking for **QA Automation opportunities**
+- 📍 Open to **QA Automation, SDET and junior .NET roles** in Latvia from early 2027
 
 ## 🧭 Background
 
@@ -29,7 +29,7 @@ Now I'm bringing both together — technical depth with an understanding of the 
 ## 📌 Featured Project
 
 **[Techmart QA Automation Framework](https://github.com/AumSohoni/Techmart-testing-suite)**
-An end-to-end QA automation framework built on a sample e-commerce app — 99 automated tests across auth, cart, checkout, product browsing, and accessibility, with full API coverage, cross-browser testing (Chromium/Firefox/WebKit), Page Object Model architecture, and a CI/CD pipeline via GitHub Actions. Includes a full QA documentation set: risk-based test plan, manual test cases, and setup guides.
+An end-to-end QA automation framework built on a sample e-commerce app — 449 automated tests across auth, cart, checkout, product browsing, and accessibility, with full API coverage, cross-browser testing (Chromium/Firefox/WebKit), Page Object Model architecture, and a CI/CD pipeline via GitHub Actions. Includes a full QA documentation set: risk-based test plan, manual test cases, and setup guides.
 
 ## 🌍 Languages
 
@@ -40,4 +40,4 @@ Hindi & English (fluent) · German (A2) · Latvian (A1)
 - LinkedIn: https://www.linkedin.com/in/aumsohoni/
 - Email: aumsohoni1110@gmail.com
 
-*Currently open to QA Automation roles in Latvia — always happy to connect with others in QA, testing, or software development.*
+*Currently open to QA Automation, SDET and junior .NET roles in Latvia — always happy to connect with others in QA, testing, or software development.*
